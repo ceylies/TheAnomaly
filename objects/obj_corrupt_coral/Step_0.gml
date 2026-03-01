@@ -1,0 +1,1 @@
+pulse += pulse_speed;
